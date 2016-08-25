@@ -8,7 +8,9 @@ $ npm install cors -S
 
 $ npm i connect-multiparty -S
 
-$ npm i gm -S                            GRAPHIC MAGIC
+*PREDPOGOJ: NALOZEN GRAPHIC MAGIC LOKALNO NA RACUNALNIKU!!
+
+$ npm i gm -S                            GRAPHIC MAGIC - for converting images 
 
 ```
 
